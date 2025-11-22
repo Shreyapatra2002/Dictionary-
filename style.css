@@ -1,0 +1,154 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url('images/background.avif'); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    opacity: 0.9;
+}
+
+/* Main Container */
+main {
+    background-image: url('images/1.jpeg');
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3), 0 6px 6px rgba(0, 0, 0, 0.2); 
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+    margin: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2); 
+    background-color: rgba(255, 255, 255, 0.8); 
+    backdrop-filter: blur(5px); 
+}
+
+/* Input Section */
+#input {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+#text {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid rgba(204, 204, 204, 0.5); 
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+    background-color: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+#text:focus {
+    border-color: #007BFF;
+    box-shadow: 0 4px 10px rgba(0, 123, 255, 0.3); 
+}
+
+/* 3D Button Styles */
+#btn {
+    width: 100%;
+    padding: 15px 20px;
+    background: linear-gradient(145deg, rgb(210, 85, 210), #6b07c8); 
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    position: relative;
+    transform: translateY(0);
+    box-shadow: 0 6px 0 #4b0082, 0 8px 10px rgba(0, 0, 0, 0.3);
+    transition: all 0.2s ease;
+}
+
+#btn:hover {
+    background: linear-gradient(145deg, #8a2be2, purple);
+    box-shadow: 0 4px 0 #4b0082, 0 6px 10px rgba(0, 0, 0, 0.3); 
+    transform: translateY(2px);
+}
+
+#btn:active {
+    background: linear-gradient(145deg, #6a1b9a, #4b0082); 
+    box-shadow: 0 2px 0 #4b0082, 0 3px 10px rgba(0, 0, 0, 0.3); 
+    transform: translateY(4px); 
+}
+
+/* Result Section */
+#result {
+    margin-top: 20px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.9); 
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); 
+    visibility: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.2); 
+
+#result h2 {
+    margin: 0 0 10px;
+    font-size: 24px;
+    color: #333;
+}
+
+#result p {
+    margin: 5px 0;
+    font-size: 16px;
+    color: #555;
+    font-weight: bold;
+}
+
+#sound {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    color: #007BFF;
+    transition: color 0.3s ease;
+}
+
+#sound:hover {
+    color: #023368;
+}
+
+#result p.error {
+    color: #ff0000;
+    font-weight: bold;
+    background-color: rgba(255, 0, 0, 0.1); 
+
+/* Responsive Design */
+@media (min-width: 600px) {
+    #input {
+        flex-direction: row;
+    }
+
+    #text {
+        width: 70%;
+    }
+
+    #btn {
+        width: auto;
+    }
+}
+
+@media (max-width: 400px) {
+    #result h2 {
+        font-size: 20px;
+    }
+
+    #result p {
+        font-size: 14px;
+    }
+
+    #sound {
+        font-size: 18px;
+    }
+}
